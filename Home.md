@@ -1,8 +1,12 @@
-# Welcome to the ku-polls wiki!
+# Home
 
-This is a wiki of ku-polls project.
+Project documentation for KU Polls web application project.
 
 # Roadmap
 
+- [Vision Statement](https://github.com/ChaiyawutTar/ku-polls/wiki/Vision-Statement)
+- [Requirements](https://github.com/ChaiyawutTar/ku-polls/wiki/Requirements)
+- [Development Plan](https://github.com/ChaiyawutTar/ku-polls/wiki/Development-Plan)
 - [Iteration 1 Plan](https://github.com/ChaiyawutTar/ku-polls/wiki/Iteration-1-Plan)
-
+- [Iteration 2 Plan](https://github.com/ChaiyawutTar/ku-polls/wiki/Iteration-2-Plan)
+- [Project Board](https://github.com/ChaiyawutTar/ku-polls/wiki/Home/wiki/)
