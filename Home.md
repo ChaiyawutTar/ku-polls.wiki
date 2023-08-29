@@ -4,5 +4,5 @@ This is a wiki of ku-polls project.
 
 # Roadmap
 
-[Iteration 1 Plan](https://github.com/ChaiyawutTar/ku-polls/wiki/Iteration-1-Plan)
+- [Iteration 1 Plan](https://github.com/ChaiyawutTar/ku-polls/wiki/Iteration-1-Plan)
 
