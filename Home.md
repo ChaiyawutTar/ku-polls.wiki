@@ -1,5 +1,3 @@
-# Home
-
 Project documentation for KU Polls web application project.
 
 # Roadmap
