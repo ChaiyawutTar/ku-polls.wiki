@@ -15,7 +15,7 @@ A workable web app that displays poll questions and allows visitors to select a 
 2. The application displays the total number of "votes" for each choice in a poll. The outcomes are persistent across restarts.
 
 ## Tasks
-All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Savetang19/projects/2/views/2).
+All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/ChaiyawutTar/projects/1).
 
 ## Retrospective Summary
 ### What went right?
