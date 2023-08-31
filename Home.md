@@ -7,4 +7,4 @@ Project documentation for KU Polls web application project.
 - [Development Plan](https://github.com/ChaiyawutTar/ku-polls/wiki/Development-Plan)
 - [Iteration 1 Plan](https://github.com/ChaiyawutTar/ku-polls/wiki/Iteration-1-Plan)
 - [Iteration 2 Plan](https://github.com/ChaiyawutTar/ku-polls/wiki/Iteration-2-Plan)
-- [Project Board](https://github.com/ChaiyawutTar/ku-polls/wiki/Home/wiki/)
+- [Project Board](https://github.com/users/ChaiyawutTar/projects/1)
