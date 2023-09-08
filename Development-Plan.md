@@ -41,6 +41,10 @@ At the start of each iteration, the project pland and project requirements are r
 |:---------:|-----------|
 |     1     | Application displays a list of active polls and allows voting on each poll. |
 |           | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+|     2     | Add end dates to polls to restrict voting after the specified date. |
+|           | Implement methods for checking if a poll is published and if a user can vote, with accompanying unit tests. |
+|           | Enhance navigation for users to return to the polls list or view results without voting. |
+
 
 ## Technology and Tools
 
