@@ -1,6 +1,5 @@
-# Milestone Iteration 2: Enhancing Functionality and User Experience
 
-## Goal
+## Goal for the Iteration
 The primary goal of this iteration is to further enhance the web app's functionality, navigation, and user experience. We aim to improve the user interface, add features like poll end dates, and ensure a more user-friendly experience for both visitors and administrators.
 
 ## Features
