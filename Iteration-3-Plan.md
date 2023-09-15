@@ -1,4 +1,4 @@
-# Iteration 3 Plan
+
 
 ## Goal for the Iteration
 The goal of Iteration 3 is to implement user authentication and the ability to vote on polls while ensuring that visitors can only vote once per poll question and can change their vote during the voting period. Additionally, we aim to display the previously selected choice if a user revisits a poll they've already voted on.
