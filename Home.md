@@ -8,5 +8,5 @@ Project documentation for KU Polls web application project.
 - [Iteration 1 Plan](https://github.com/ChaiyawutTar/ku-polls/wiki/Iteration-1-Plan)
 - [Iteration 2 Plan](https://github.com/ChaiyawutTar/ku-polls/wiki/Iteration-2-Plan)
 - [Iteration 3 Plan](https://github.com/ChaiyawutTar/ku-polls/wiki/Iteration-3-Plan)
-- [Domain Models](https://github.com/ChaiyawutTar/ku-polls/blob/main/Diagram/Domain_model.jpeg)
+- [Domain Models](https://github.com/ChaiyawutTar/ku-polls/wiki/Domain-models)
 - [Project Board](https://github.com/users/ChaiyawutTar/projects/1)
